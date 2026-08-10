@@ -1,0 +1,20 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compiled Java files
+*.class
+
+# Build output
+out/
+target/
+
+# Logs
+*.log
+
+# Environment/secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
